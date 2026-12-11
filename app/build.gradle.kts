@@ -57,7 +57,7 @@ dependencies {
     //For Room Database
     val room_version = "2.8.5"
     implementation("androidx.room:room-runtime:$room_version")
-    ksp("androidx.room:room-compiler:2.5.0")
+    ksp("androidx.room:room-compiler:$room_version")
 
     // For Coroutines
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
