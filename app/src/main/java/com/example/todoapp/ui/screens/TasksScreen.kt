@@ -47,7 +47,10 @@ fun ToDoListScreen(viewModel: TaskViewModel) {
     Scaffold(
         floatingActionButton = {
             ExtendedFloatingActionButton(
-                onClick = { },
+                onClick = {
+                    taskToEdit = null
+                    showEditorDialog = true
+                },
                 shape = RoundedCornerShape(16.dp),
                 containerColor = darkGray,
                 contentColor = Color.White,
@@ -122,6 +125,28 @@ fun ToDoListScreen(viewModel: TaskViewModel) {
                 }
             }
         }
+    }
+
+    if (showEditorDialog) {
+
+        TaskEditorDialog(
+            task = taskToEdit,
+            onSave = { newName ->
+                if (taskToEdit == null) {
+                    viewModel.addTask(TaskItem(taskName = newName, isDone = false))
+                } else {
+                    taskToEdit?.let { currentTask ->
+                        viewModel.updateTask(currentTask.copy(taskName = newName))
+                    }
+                }
+                showEditorDialog = false
+                taskToEdit = null
+            },
+            onCancel = {
+                showEditorDialog = false
+                taskToEdit = null
+            }
+        )
     }
 
 }

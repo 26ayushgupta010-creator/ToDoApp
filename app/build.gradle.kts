@@ -64,4 +64,6 @@ dependencies {
 
     //For extra icons
     implementation("androidx.compose.material:material-icons-extended")
+
+    implementation("androidx.core:core-splashscreen:1.2.0")
 }
