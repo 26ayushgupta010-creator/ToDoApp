@@ -14,14 +14,14 @@
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:label="@style/Theme.ToDoApp.Splash"
-            android:theme="@style/Theme.ToDoApp"
+            android:theme="@style/Theme.ToDoApp.Splash"
             android:windowSoftInputMode="adjustResize">
+
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+
         </activity>
     </application>
 
