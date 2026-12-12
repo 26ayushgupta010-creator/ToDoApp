@@ -73,7 +73,7 @@ dependencies {
     ksp("com.google.dagger:hilt-android-compiler:2.61")
 
     //For Navigation
-    implementation("androidx.hilt:hilt-navigartion-compose:1.3.0")
+    implementation("androidx.hilt:hilt-navigation-compose:1.3.0")
 
 
     implementation("androidx.hilt:hilt-work:1.4.0")
