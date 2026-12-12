@@ -2,6 +2,7 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     id("com.google.devtools.ksp")
+    id("com.google.dagger.hilt.android")
 }
 
 android {
@@ -66,4 +67,16 @@ dependencies {
     implementation("androidx.compose.material:material-icons-extended")
 
     implementation("androidx.core:core-splashscreen:1.2.0")
+
+    //For Hilt
+    implementation("com.google.dagger:hilt-android:2.61")
+    ksp("com.google.dagger:hilt-android-compiler:2.61")
+
+    //For Navigation
+    implementation("androidx.hilt:hilt-navigartion-compose:1.3.0")
+
+
+    implementation("androidx.hilt:hilt-work:1.4.0")
+    // When using Kotlin.
+    ksp("androidx.hilt:hilt-compiler:1.4.0")
 }
